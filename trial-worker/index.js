@@ -425,7 +425,7 @@ h1 em{font-style:normal;color:var(--mint)}
 
 <section class="sec"><div class="w">
   <h2 class="t">What your customers get</h2>
-  <p class="sub">The same assistant, on your own WhatsApp number, from day one of the pilot.</p>
+  <p class="sub">The same assistant. The pilot runs on a chat link, and you get your own WhatsApp number once you move to a paid plan.</p>
   <div class="cards">
     <div class="card"><div class="n">1</div><h3>Instant answers</h3><p>Timings, prices and questions answered in seconds, in English, Hindi or Hinglish. Voice notes too.</p></div>
     <div class="card"><div class="n">2</div><h3>Open at 11pm on Sunday</h3><p>Customers get a reply at any hour, and you wake up to their details instead of missed messages.</p></div>
