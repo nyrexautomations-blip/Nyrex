@@ -140,7 +140,7 @@
     var heroSel='.board-hero,.pagehead';
     var seen=[];
     Array.prototype.forEach.call(targets,function(el){
-      if(el.closest(heroSel)) return;
+      if(el.closest(heroSel)||el.classList.contains('trial-form')) return;
       var sibs=el.parentNode?Array.prototype.filter.call(el.parentNode.children,function(c){return c.classList.contains('reveal')}):[];
       el.classList.add('reveal');
       el.style.setProperty('--d',Math.min(sibs.length*0.08,0.4)+'s');
@@ -148,8 +148,8 @@
     });
     if('IntersectionObserver' in window){
       var io=new IntersectionObserver(function(entries){
-        entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
-      },{threshold:0.12,rootMargin:'0px 0px -6% 0px'});
+        entries.forEach(function(e){if(e.isIntersecting&&(e.intersectionRatio>=0.12||e.intersectionRect.height>=120)){e.target.classList.add('in');io.unobserve(e.target)}});
+      },{threshold:[0,0.12],rootMargin:'0px 0px -6% 0px'});
       seen.forEach(function(el){io.observe(el)});
     }else{
       seen.forEach(function(el){el.classList.add('in')});
